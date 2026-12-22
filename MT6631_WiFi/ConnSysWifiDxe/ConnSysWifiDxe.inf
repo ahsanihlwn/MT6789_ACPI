@@ -1,0 +1,45 @@
+[Defines]
+  INF_VERSION = 0x00010005
+  BASE_NAME   = Mtk6631ConnSysWifiDxe
+  FILE_GUID   = 9F5B8C3D-1301-4C8A-A4E2-74D108B4A007
+  MODULE_TYPE = DXE_DRIVER
+  ENTRY_POINT = ConnSysWifiDxeEntry
+
+[Sources]
+  ConnSysWifiDxe.c
+  ../ConnSysBtDxe/ConnSysBoardCheck.c
+  ../../Library/ConnSysCore/MtkConnSysHw.c
+  ../../Library/ConnSysCore/MtkBtif.c
+  ../../Library/ConnSysCore/MtkStp.c
+  ../../Library/ConnSysCore/MtkWmt.c
+  ../../Library/ConnSysCore/MtkWifi6631.c
+  ../../Applications/Fastboot/BootloaderConfig.c
+
+[Packages]
+  MdePkg/MdePkg.dec
+  EmbeddedPkg/EmbeddedPkg.dec
+  Mt6789Pkg/Mt6789Pkg.dec
+
+[LibraryClasses]
+  BaseLib
+  BaseMemoryLib
+  DebugLib
+  FdtLib
+  HobLib
+  IoLib
+  MemoryAllocationLib
+  UefiBootServicesTableLib
+  UefiDriverEntryPoint
+  UefiLib
+
+[Guids]
+  gMt6789BootInfoHobGuid
+
+[Protocols]
+  gEfiAcpiTableProtocolGuid
+
+[Depex]
+  gEfiAcpiTableProtocolGuid
+
+[BuildOptions]
+  GCC:*_*_*_CC_FLAGS = -DMTK_BOOTINFO_EDK2 -ffreestanding -I$(WORKSPACE)/Platform/MediaTek/Mt6789Pkg/Library/ConnSysCore

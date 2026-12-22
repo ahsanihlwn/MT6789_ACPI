@@ -1,0 +1,44 @@
+[Defines]
+  INF_VERSION = 0x00010005
+  BASE_NAME   = MtkTrustKernelFtpmAcpiDxe
+  FILE_GUID   = 9F5B8C3D-1301-4C8A-A4E2-74D108B4A00A
+  MODULE_TYPE = DXE_DRIVER
+  ENTRY_POINT = FtpmAcpiDxeEntry
+
+[Sources]
+  FtpmAcpiDxe.c
+  FtpmBoardCheck.c
+  ../../Applications/Fastboot/BootloaderConfig.c
+  ../../../../SanI/SanIFirmwarePkg/Library/SanINvramStore/SanINvramStore.c
+  ../../../../SanI/SanIFirmwarePkg/Applications/SetupUiV2/SanIUefiNvram.c
+
+[Packages]
+  MdePkg/MdePkg.dec
+  EmbeddedPkg/EmbeddedPkg.dec
+  Mt6789Pkg/Mt6789Pkg.dec
+
+[LibraryClasses]
+  BaseLib
+  BaseMemoryLib
+  DebugLib
+  FdtLib
+  HobLib
+  MemoryAllocationLib
+  UefiBootServicesTableLib
+  UefiDriverEntryPoint
+  UefiLib
+
+[Guids]
+  gMt6789BootInfoHobGuid
+
+[Protocols]
+  gEfiAcpiTableProtocolGuid
+  gEfiBlockIoProtocolGuid
+  gEfiPartitionInfoProtocolGuid
+  gEfiSimpleFileSystemProtocolGuid
+
+[Depex]
+  gEfiAcpiTableProtocolGuid
+
+[BuildOptions]
+  GCC:*_*_*_CC_FLAGS = -DMTK_BOOTINFO_EDK2 -ffreestanding -I$(WORKSPACE)/Platform/SanI/SanIFirmwarePkg/Include/Library -I$(WORKSPACE)/Platform/SanI/SanIFirmwarePkg/Applications/SetupUiV2

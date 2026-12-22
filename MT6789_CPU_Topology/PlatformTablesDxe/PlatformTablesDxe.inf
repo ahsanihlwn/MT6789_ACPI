@@ -1,0 +1,36 @@
+[Defines]
+  INF_VERSION = 0x00010005
+  BASE_NAME = Mt6789PlatformTablesDxe
+  FILE_GUID = 14955341-C734-408B-B757-681749BB2B63
+  MODULE_TYPE = DXE_DRIVER
+  ENTRY_POINT = PlatformTablesEntry
+[Sources]
+  PlatformTablesDxe.c
+  BoardContract.c
+  BoardContract.h
+  CoreTables.h
+  CpuTopologyTables.h
+  MaliGpuAml.h
+[Packages]
+  MdePkg/MdePkg.dec
+  MdeModulePkg/MdeModulePkg.dec
+  EmbeddedPkg/EmbeddedPkg.dec
+  Mt6789Pkg/Mt6789Pkg.dec
+[LibraryClasses]
+  BaseLib
+  BaseMemoryLib
+  DebugLib
+  FdtLib
+  HobLib
+  MemoryAllocationLib
+  UefiBootServicesTableLib
+  UefiDriverEntryPoint
+[Guids]
+  gMt6789BootInfoHobGuid
+[Protocols]
+  gEfiAcpiTableProtocolGuid
+  gEfiSmbiosProtocolGuid
+[Depex]
+  gEfiAcpiTableProtocolGuid AND gEfiSmbiosProtocolGuid
+[BuildOptions]
+  GCC:*_*_*_CC_FLAGS = -DMTK_BOOTINFO_EDK2

@@ -1,0 +1,40 @@
+[Defines]
+  INF_VERSION = 0x00010005
+  BASE_NAME   = MtkCamSysAcpiDxe
+  FILE_GUID   = 9F5B8C3D-1301-4C8A-A4E2-74D108B4A00E
+  MODULE_TYPE = DXE_DRIVER
+  ENTRY_POINT = CamSysAcpiDxeEntry
+
+[Sources]
+  CamSysAcpiDxe.c
+  CamSysBoardCheck.c
+  BootloaderConfig.c
+
+[Packages]
+  MdePkg/MdePkg.dec
+  EmbeddedPkg/EmbeddedPkg.dec
+  Mt6789Pkg/Mt6789Pkg.dec
+
+[LibraryClasses]
+  BaseLib
+  BaseMemoryLib
+  DebugLib
+  FdtLib
+  HobLib
+  IoLib
+  MemoryAllocationLib
+  UefiBootServicesTableLib
+  UefiDriverEntryPoint
+  UefiLib
+
+[Guids]
+  gMt6789BootInfoHobGuid
+
+[Protocols]
+  gEfiAcpiTableProtocolGuid
+
+[Depex]
+  gEfiAcpiTableProtocolGuid
+
+[BuildOptions]
+  GCC:*_*_*_CC_FLAGS = -DMTK_BOOTINFO_EDK2 -ffreestanding

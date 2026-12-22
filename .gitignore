@@ -1,0 +1,22 @@
+# Compiled ACPI / UEFI outputs
+*.aml
+*.efi
+*.bin
+*.obj
+*.o
+*.lib
+*.dll
+*.pdb
+*.hex
+*.dsl
+out/
+Build/
+build/
+
+# Editor / OS junk
+.DS_Store
+Thumbs.db
+*.swp
+*.bak
+*~
+.vscode/
