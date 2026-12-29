@@ -32,6 +32,7 @@ This repository contains **pure source code only** (`.asl`, `.c`, `.h`, `.inf`, 
 | `MT6789_Gen97_Modem/` | MediaTek Gen97 cellular modem (`CCIF` / `DPMAIF` / `MD`) | `SANI0009` (`MDM0`) | `Modem.asl`, `ModemAcpiDxe/` |
 | `MT6789_ISP6s_CamSys/` | MediaTek ISP6s Camera Subsystem (`CamSys`) | `SANI000E` (`CAM0`) | `CamSys.asl`, `CamSysAcpiDxe/` |
 | `MT6789_JpgEnc/` | Hardware JPEG encoder block | `SANI000F` (`JPG0`) | `JpgEnc.asl` |
+| `MT6789_Vcodec/` | Hardware Video Codec (`VDEC` + `VENC` direct MMIO, GIC GSIV `490` / `374`) | `SANI0010` (`VCD0`) | `Vcodec.asl`, `VcodecAcpiDxe/` |
 | `MT6789_TrustKernel_fTPM/` | ARM64 S-EL1 firmware TPM 2.0 interface | `MSFT0101` (`TPM0`) | `Ftpm.asl`, `FtpmAcpiDxe/` |
 
 ---
