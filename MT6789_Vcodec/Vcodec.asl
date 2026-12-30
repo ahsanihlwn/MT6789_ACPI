@@ -2,7 +2,7 @@
  * Stock-derived MT6789 Hardware Video Codec (VDEC + VENC) ACPI SSDT
  * for Windows 11 ARM64 (ACPI\SANI0010, \_SB.VCD0 -> MtkVcodec.sys).
  *
- * Strictly disjoint from all 16 existing SAN I P13001L ACPI devices:
+ * Strictly disjoint from all 16 existing MT6789 SAN I ACPI devices:
  *   - SANI0001 (\_SB.TCH0): SPI0 0x1100A000
  *   - SANI0004/0062 (\_SB.GPU0): Mali 0x13000000, DISP 0x14000000.., GCE 0x10228000, IRQs 333, 428..432
  *   - SANI0005 (\_SB.BAT0): PWRAP 0x10026000, I2C5 0x11017000
@@ -22,7 +22,7 @@
  *   - MTKU0001 (\_SB.UFS0): UFSHCI 0x11270000, IRQ 169
  *
  * Sources:
- *   - P13001L/vendor_boot/dtb/0.dts (/soc/vdec@16000000, /soc/venc@17000000, /soc/vcu@16000000)
+ *   - MT6789 stock vendor_boot DTB (/soc/vdec@16000000, /soc/venc@17000000, /soc/vcu@16000000)
  *   - libvcodecdrv_v3a.so (H264_HAL_SetRegBase @ 0x868a0: 0x16000000..0x1602F000)
  *   - libvcodec_utility_v3a.so (VENC_GetHWRegBase @ 0x1d874: 0x17020000 len 0x2000)
  *   - clk-mt6789-vcodec.ko (VDEC_GCON 0x1602F000, VENC_GCON 0x17000000)

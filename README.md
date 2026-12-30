@@ -3,7 +3,7 @@
 Common **ARM64 ACPI (ASL / EDK II DXE)** source definitions for the **MediaTek MT6789 (Helio G99 / HG99U)** SoC, maintained as part of the **RennsProject SAN I** UEFI ecosystem.
 
 > **Hardware Validation & Portability Notice**
-> These common MT6789 ACPI tables and UEFI DXE table installers have been **tested on the itel VistaTab 30 Pro** running ARM64 Windows 11. Because board designs vary across manufacturers (GPIO assignments, regulator/PMIC rails, panel/backlight bindings, camera sensors, audio codecs, and memory-map reservations), **minor board-specific adjustments may be required** when porting to other MediaTek MT6789 devices. Always cross-check MMIO ranges, IRQs, and board checks against your target device's stock Device Tree Blob (DTB).
+> These common MT6789 ACPI tables and UEFI DXE table installers have been **tested on MediaTek MT6789 ARM64 reference hardware** running Windows 11 ARM64. Because board designs vary across manufacturers (GPIO assignments, regulator/PMIC rails, panel/backlight bindings, camera sensors, audio codecs, and memory-map reservations), **minor board-specific adjustments may be required** when porting to other MediaTek MT6789 devices. Always cross-check MMIO ranges, IRQs, and board checks against your target device's stock Device Tree Blob (DTB).
 
 ---
 
@@ -31,8 +31,8 @@ This repository contains **pure source code only** (`.asl`, `.c`, `.h`, `.inf`, 
 | `MT6631_Bluetooth/` | MediaTek ConnSys Bluetooth (`MT6631` / `soc2_2`) | `SANI0006` (`WCN0`) | `ConnSysBt.asl`, `ConnSysBtDxe/` |
 | `MT6789_Gen97_Modem/` | MediaTek Gen97 cellular modem (`CCIF` / `DPMAIF` / `MD`) | `SANI0009` (`MDM0`) | `Modem.asl`, `ModemAcpiDxe/` |
 | `MT6789_ISP6s_CamSys/` | MediaTek ISP6s Camera Subsystem (`CamSys`) | `SANI000E` (`CAM0`) | `CamSys.asl`, `CamSysAcpiDxe/` |
+| `MT6789_Vcodec/` | MediaTek Hardware Video Codec (`VDEC` + `VENC`) | `SANI0010` (`VCD0`) | `Vcodec.asl`, `VcodecAcpiDxe/` |
 | `MT6789_JpgEnc/` | Hardware JPEG encoder block | `SANI000F` (`JPG0`) | `JpgEnc.asl` |
-| `MT6789_Vcodec/` | Hardware Video Codec (`VDEC` + `VENC` direct MMIO, GIC GSIV `490` / `374`) | `SANI0010` (`VCD0`) | `Vcodec.asl`, `VcodecAcpiDxe/` |
 | `MT6789_TrustKernel_fTPM/` | ARM64 S-EL1 firmware TPM 2.0 interface | `MSFT0101` (`TPM0`) | `Ftpm.asl`, `FtpmAcpiDxe/` |
 
 ---
