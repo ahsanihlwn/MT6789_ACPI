@@ -1,6 +1,6 @@
 # MT6789_ACPI — Common MediaTek MT6789 ARM64 ACPI Source Code
 
-Common **ARM64 ACPI (ASL / EDK II DXE)** source definitions for the **MediaTek MT6789 (Helio G99 / HG99U)** SoC, maintained as part of the **RennsProject SAN I** UEFI ecosystem.
+Common **ARM64 ACPI (ASL / EDK II DXE)** source definitions for the **MediaTek MT6789 (Helio G99 / HG99U)** SoC, maintained as part of the **SAN UEFI I** (**SAN UEFI**, Generation **I** — by **RennsProject**) ecosystem for running **Windows 11 ARM64** and **Linux ARM64** on MediaTek devices.
 
 > **Hardware Validation & Portability Notice**
 > These common MT6789 ACPI tables and UEFI DXE table installers have been **tested on MediaTek MT6789 ARM64 reference hardware** running Windows 11 ARM64. Because board designs vary across manufacturers (GPIO assignments, regulator/PMIC rails, panel/backlight bindings, camera sensors, audio codecs, and memory-map reservations), **minor board-specific adjustments may be required** when porting to other MediaTek MT6789 devices. Always cross-check MMIO ranges, IRQs, and board checks against your target device's stock Device Tree Blob (DTB).
