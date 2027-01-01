@@ -41,4 +41,4 @@
   gEfiAcpiTableProtocolGuid
 
 [BuildOptions]
-  GCC:*_*_*_CC_FLAGS = -DMTK_BOOTINFO_EDK2 -ffreestanding -I$(WORKSPACE)/Platform/SanI/SanIFirmwarePkg/Include/Library -I$(WORKSPACE)/Platform/SanI/SanIFirmwarePkg/Applications/SetupUiV2
+  GCC:*_*_*_CC_FLAGS = -DMTK_BOOTINFO_EDK2 -ffreestanding

@@ -43,4 +43,4 @@
   gEfiAcpiTableProtocolGuid
 
 [BuildOptions]
-  GCC:*_*_*_CC_FLAGS = -DMTK_BOOTINFO_EDK2 -ffreestanding -I$(WORKSPACE)/Platform/MediaTek/Mt6789Pkg/Library/ConnSysCore
+  GCC:*_*_*_CC_FLAGS = -DMTK_BOOTINFO_EDK2 -ffreestanding
