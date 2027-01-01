@@ -1,0 +1,40 @@
+# SPDX-License-Identifier: BSD-2-Clause-Patent
+[Defines]
+  INF_VERSION = 0x00010005
+  BASE_NAME = MtkMaliDisplayAcpiDxe
+  FILE_GUID = 234B0AB1-7277-4200-8D9F-A1A130016262
+  MODULE_TYPE = DXE_DRIVER
+  ENTRY_POINT = MaliDisplayAcpiDxeEntry
+
+[Sources]
+  MaliDisplayAcpi.c
+  MaliDisplayAml.h
+  MaliDisplayIrqAml.h
+  MaliDisplayColdAml.h
+
+[Packages]
+  MdePkg/MdePkg.dec
+  Mt6789Pkg/Mt6789Pkg.dec
+
+[LibraryClasses]
+  BaseLib
+  BaseMemoryLib
+  DebugLib
+  HobLib
+  IoLib
+  UefiBootServicesTableLib
+  UefiDriverEntryPoint
+  UefiLib
+
+[Guids]
+  gMt6789BootInfoHobGuid
+
+[Protocols]
+  gEfiAcpiSdtProtocolGuid
+  gEfiAcpiTableProtocolGuid
+
+[Depex]
+  gEfiAcpiTableProtocolGuid AND gEfiAcpiSdtProtocolGuid
+
+[BuildOptions]
+  GCC:*_*_*_CC_FLAGS = -DMT6789_MALI_PERSISTENT_DXE -DMT6789_M4U_OWNER_ACPI -DMT6789_M4U_COLD_TRIAL

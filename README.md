@@ -22,9 +22,9 @@ This repository contains **pure source code only** (`.asl`, `.c`, `.h`, `.inf`, 
 |---|---|---|---|
 | `MT6789_CPU_Topology/` | Core ACPI (`DSDT`, `FADT`, `MADT`, `GTDT`, `PPTT`) + big.LITTLE (`6× Cortex-A55` + `2× Cortex-A76`) & base Mali GPU table | `ACPI0007` (`CP00`–`CP07`), `SANI0004` (`GPU0`) | `DSDT.asl`, `PlatformTablesDxe/` (`.c`, `.h`, `.inf`, `MaliGpu.asl`) |
 | `MT6789_CPUFreq/` | MediaTek MT6789 CPU frequency domains (LITTLE & BIG clusters) | `SANI000D` (`CPUP`) | `CpuFreq.asl` |
-| `ARM_Mali-G57_MC2/` | ARM Mali-G57 MC2 GPU & display/MMIO resource variants | `SANI0004` / `SANI0062` (`GPU0`) | `MaliGpuDisplay.asl` |
+| `ARM_Mali-G57_MC2/` | ARM Mali-G57 MC2 GPU & display/MMIO resource variants | `SANI0004` / `SANI0062` (`GPU0`) | `MaliGpuDisplay.asl`, `MaliDisplayAcpiDxe/` |
 | `MT6789_LVTS_Thermal/` | MT6789 LVTS GPU thermal sensor | `SANI0063` (`GTH0`) | `GpuThermalSensor.asl` |
-| `MT6789_UFSHCI_Storage/` | MediaTek UFSHCI storage controller | `MTKU0001` (`UFS0`) | `MtkUfshci.asl` |
+| `MT6789_UFSHCI_Storage/` | MediaTek UFSHCI storage controller | `MTKU0001` (`UFS0`) | `MtkUfshci.asl`, `UfsAcpi/` |
 | `MT6789_MUSB20_Host/` | MediaTek MUSB 2.0 Host/OTG controller | `SANI000A` (`USB0`) | `UsbHost.asl`, `UsbHostAcpiDxe/` |
 | `MT6789_DISP_PWM_Buttons/` | Display PWM backlight & hardware power/button control | `SANI000B` (`DPW0`) | `DisplayPower.asl`, `DisplayPowerAcpiDxe/` |
 | `MT6631_WiFi/` | MediaTek ConnSys Wi-Fi (`MT6631` / `soc2_2`) | `SANI0007` (`WIF0`) | `ConnSysWifi.asl`, `ConnSysWifiDxe/` |
