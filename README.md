@@ -95,6 +95,8 @@ Before deploying these tables on a non-reference MT6789 phone or tablet:
 
 ---
 
-## License
+## License & Credits
 
 Licensed under the **BSD-2-Clause-Patent** license (matching TianoCore EDK II). See [LICENSE](LICENSE) for details.
+
+- **Upstream Foundation:** Built for **SAN UEFI I**, whose MediaTek ARM64 EDK II silicon foundation originated from **[linux-mediatek/edk2-mtk](https://github.com/linux-mediatek/edk2-mtk)** and **[TianoCore EDK II](https://github.com/tianocore/edk2)**.
