@@ -17,6 +17,7 @@
  *   MtkVcodec.sys runs a hardware job.
  */
 #include <PiDxe.h>
+#include <Guid/EventGroup.h>
 #include <Library/BaseLib.h>
 #include <Library/DebugLib.h>
 #include <Library/IoLib.h>

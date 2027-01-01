@@ -12,6 +12,7 @@
  * - Shares marker GUID 9e5c2b14-3a87-4d62-a419-7150bc8e2f09 with MODEMACPI.EFI.
  */
 #include <PiDxe.h>
+#include <Guid/EventGroup.h>
 #include <Library/BaseLib.h>
 #include <Library/DebugLib.h>
 #include <Library/MemoryAllocationLib.h>

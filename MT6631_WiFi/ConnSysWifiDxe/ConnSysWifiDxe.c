@@ -25,6 +25,7 @@
  *   Mali (SANI0004), and OS boot remain completely unaffected.
  */
 #include <PiDxe.h>
+#include <Guid/EventGroup.h>
 #include <Library/BaseLib.h>
 #include <Library/BaseMemoryLib.h>
 #include <Library/DebugLib.h>

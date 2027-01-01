@@ -17,7 +17,7 @@
 #include <libfdt.h>
 #include "BootInfo.h"
 #include "PlatformTablesDiag.h"
-#include "../../Applications/Fastboot/BootloaderConfig.h"
+#include "BootloaderConfig.h"
 #include "MtkDisplayPowerAml.h"
 
 extern EFI_GUID gMt6789BootInfoHobGuid;

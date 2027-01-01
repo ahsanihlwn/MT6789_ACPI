@@ -8,7 +8,7 @@
 [Sources]
   VcodecAcpiDxe.c
   VcodecBoardCheck.c
-  BootloaderConfig.c
+  ../../Mt6789Pkg/Library/BootloaderConfig/BootloaderConfig.c
 
 [Packages]
   MdePkg/MdePkg.dec

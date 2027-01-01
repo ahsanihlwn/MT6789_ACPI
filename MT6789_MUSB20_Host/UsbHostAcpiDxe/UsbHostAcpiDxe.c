@@ -11,6 +11,7 @@
  * - Shares marker GUID a1c4f920-1301-4a8e-9b77-11200000000a with USBACPI.EFI.
  */
 #include <PiDxe.h>
+#include <Guid/EventGroup.h>
 #include <Library/BaseLib.h>
 #include <Library/DebugLib.h>
 #include <Library/MemoryAllocationLib.h>

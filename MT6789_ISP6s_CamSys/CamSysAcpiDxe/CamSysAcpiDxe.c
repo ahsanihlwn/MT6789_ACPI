@@ -13,6 +13,7 @@
  *   RST/PDN (16/17/19/20) OFF (0 mW idle) until the Windows camera driver opens a sensor.
  */
 #include <PiDxe.h>
+#include <Guid/EventGroup.h>
 #include <Library/BaseLib.h>
 #include <Library/DebugLib.h>
 #include <Library/IoLib.h>

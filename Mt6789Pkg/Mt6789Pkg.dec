@@ -1,0 +1,18 @@
+# SPDX-License-Identifier: BSD-2-Clause-Patent
+[Defines]
+  DEC_SPECIFICATION = 0x0001001A
+  PACKAGE_NAME      = Mt6789Pkg
+  PACKAGE_GUID      = 7C4B9A2E-6789-4F01-9A32-52454E4E5301
+  PACKAGE_VERSION   = 1.0
+
+[Includes]
+  Include
+  Library/ConnSysCore
+  Library/SanINvram
+
+[LibraryClasses]
+  BootInfoLib|Include/BootInfo.h
+  SanINvramStoreLib|Include/Library/SanINvramStore.h
+
+[Guids]
+  gMt6789BootInfoHobGuid = { 0xd2889771, 0x00ed, 0x4321, { 0xb5, 0x99, 0x7e, 0xd4, 0x23, 0x36, 0x68, 0xa9 } }

@@ -20,6 +20,7 @@ This repository contains **pure source code only** (`.asl`, `.c`, `.h`, `.inf`, 
 
 | Module Directory | Subsystem | ACPI Device / `_HID` | Included Sources |
 |---|---|---|---|
+| `Mt6789Pkg/` | Self-contained EDK II package declaration (`Mt6789Pkg.dec`), shared headers (`BootInfo.h`, `PlatformTablesDiag.h`, `BootloaderConfig.h`, `Sha256.h`, `MtkFtpmSmcAbi.h`), and helper libraries (`BootloaderConfig`, `Sha256`, `ConnSysCore`, `SanINvram`) | *(EDK II Package)* | `Mt6789Pkg.dec`, `Include/`, `Library/` |
 | `MT6789_CPU_Topology/` | Core ACPI (`DSDT`, `FADT`, `MADT`, `GTDT`, `PPTT`) + big.LITTLE (`6× Cortex-A55` + `2× Cortex-A76`) & base Mali GPU table | `ACPI0007` (`CP00`–`CP07`), `SANI0004` (`GPU0`) | `DSDT.asl`, `PlatformTablesDxe/` (`.c`, `.h`, `.inf`, `MaliGpu.asl`) |
 | `MT6789_CPUFreq/` | MediaTek MT6789 CPU frequency domains (LITTLE & BIG clusters) | `SANI000D` (`CPUP`) | `CpuFreq.asl` |
 | `ARM_Mali-G57_MC2/` | ARM Mali-G57 MC2 GPU & display/MMIO resource variants | `SANI0004` / `SANI0062` (`GPU0`) | `MaliGpuDisplay.asl`, `MaliDisplayAcpiDxe/` |

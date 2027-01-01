@@ -13,6 +13,7 @@
  *   4. Shares marker GUID 5a7f2c11-1301-4b9e-8820-5711aa334c02 with FTPMACPI.EFI.
  */
 #include <PiDxe.h>
+#include <Guid/EventGroup.h>
 #include <Library/BaseLib.h>
 #include <Library/BaseMemoryLib.h>
 #include <Library/DebugLib.h>

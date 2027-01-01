@@ -7,13 +7,13 @@
 
 [Sources]
   ConnSysWifiDxe.c
-  ../ConnSysBtDxe/ConnSysBoardCheck.c
-  ../../Library/ConnSysCore/MtkConnSysHw.c
-  ../../Library/ConnSysCore/MtkBtif.c
-  ../../Library/ConnSysCore/MtkStp.c
-  ../../Library/ConnSysCore/MtkWmt.c
-  ../../Library/ConnSysCore/MtkWifi6631.c
-  ../../Applications/Fastboot/BootloaderConfig.c
+  ../../MT6631_Bluetooth/ConnSysBtDxe/ConnSysBoardCheck.c
+  ../../Mt6789Pkg/Library/ConnSysCore/MtkConnSysHw.c
+  ../../Mt6789Pkg/Library/ConnSysCore/MtkBtif.c
+  ../../Mt6789Pkg/Library/ConnSysCore/MtkStp.c
+  ../../Mt6789Pkg/Library/ConnSysCore/MtkWmt.c
+  ../../Mt6789Pkg/Library/ConnSysCore/MtkWifi6631.c
+  ../../Mt6789Pkg/Library/BootloaderConfig/BootloaderConfig.c
 
 [Packages]
   MdePkg/MdePkg.dec

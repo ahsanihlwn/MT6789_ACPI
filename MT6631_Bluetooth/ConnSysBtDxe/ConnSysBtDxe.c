@@ -13,6 +13,7 @@
  *   powers ConnSys cleanly off and leaves boot unaffected.
  */
 #include <PiDxe.h>
+#include <Guid/EventGroup.h>
 #include <Library/BaseLib.h>
 #include <Library/BaseMemoryLib.h>
 #include <Library/DebugLib.h>
@@ -24,7 +25,7 @@
 #include <Library/UefiLib.h>
 #include <Protocol/AcpiTable.h>
 #include "PlatformTablesDiag.h"
-#include "../../Applications/UfsAudit/Sha256.h"
+#include "Sha256.h"
 #include "MtkConnSysRegs.h"
 #include "MtkConnSysHw.h"
 #include "MtkBtif.h"

@@ -8,7 +8,7 @@
 [Sources]
   ModemAcpiDxe.c
   ModemBoardCheck.c
-  ../../Applications/Fastboot/BootloaderConfig.c
+  ../../Mt6789Pkg/Library/BootloaderConfig/BootloaderConfig.c
 
 [Packages]
   MdePkg/MdePkg.dec

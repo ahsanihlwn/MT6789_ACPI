@@ -6,7 +6,7 @@
 #include <Library/HobLib.h>
 #include <libfdt.h>
 #include "BootInfo.h"
-#include "../../Applications/Fastboot/BootloaderConfig.h"
+#include "BootloaderConfig.h"
 
 extern EFI_GUID gMt6789BootInfoHobGuid;
 

@@ -18,8 +18,11 @@
 #ifndef MT6789_MALI_PERSISTENT_DXE
 #include <Protocol/ShellParameters.h>
 #endif
+#ifndef MTK_BOOTINFO_EDK2
 #define MTK_BOOTINFO_EDK2
+#endif
 #include "BootInfo.h"
+extern EFI_GUID gMt6789BootInfoHobGuid;
 #include "PlatformTablesDiag.h"
 #include "../../MT6789_CPU_Topology/PlatformTablesDxe/MaliGpuAml.h"
 #include "MaliDisplayAml.h"

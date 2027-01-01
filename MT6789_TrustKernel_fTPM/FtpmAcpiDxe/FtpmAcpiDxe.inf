@@ -8,9 +8,9 @@
 [Sources]
   FtpmAcpiDxe.c
   FtpmBoardCheck.c
-  ../../Applications/Fastboot/BootloaderConfig.c
-  ../../../../SanI/SanIFirmwarePkg/Library/SanINvramStore/SanINvramStore.c
-  ../../../../SanI/SanIFirmwarePkg/Applications/SetupUiV2/SanIUefiNvram.c
+  ../../Mt6789Pkg/Library/BootloaderConfig/BootloaderConfig.c
+  ../../Mt6789Pkg/Library/SanINvram/SanINvramStore.c
+  ../../Mt6789Pkg/Library/SanINvram/SanIUefiNvram.c
 
 [Packages]
   MdePkg/MdePkg.dec

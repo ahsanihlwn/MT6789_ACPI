@@ -10,7 +10,7 @@
   UfsAcpi.c
   MtkUfsAml.h
   UfsIrqContract.c
-  BootloaderConfig.c
+  ../../Mt6789Pkg/Library/BootloaderConfig/BootloaderConfig.c
 
 [Packages]
   EmbeddedPkg/EmbeddedPkg.dec
